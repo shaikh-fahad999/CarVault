@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoVault - Car Info Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>AutoVault</h1>
+    <p>Your ultimate car info and exploration hub</p>
+  </section>
+
+  <div class="container">
+    <!-- Search Section -->
+    <header>
+      <div class="controls">
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Enter Car Name or Company..." onkeyup="showSuggestions(this.value)">
+          <div id="suggestions" class="suggestions"></div>
+        </div>
+        <button onclick="searchCar()">Search</button>
+      </div>
+    </header>
+
+    <!-- Search Results -->
+    <div id="results" class="results"></div>
+
+    <!-- Recommended / Top Cars Section -->
+    <section class="top-cars">
+      <h2>Top Cars of the Month</h2>
+      <div class="results" id="topCars"></div>
+    </section>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 AutoVault | Developed by Shaikh Fahad</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
